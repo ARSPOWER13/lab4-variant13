@@ -1,4 +1,4 @@
-module lab4-variant13
+module github.com/ARSPOWER13/lab4-variant13
 
 go 1.25
 
